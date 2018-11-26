@@ -9,4 +9,4 @@ Each DES model consists of a certain number of states which in general will chan
 Defining the dynamics of a DES model involves specifying the temporal relationship between events. That is, which events might cause other events to be scheduled at some future time. This relationship between events can be represented as a directed graph, with each event being a node and the scheduling relationship between one event and one it schedules as a directed arc.
 
 ## Cannonical Event Graph Snippets
-![canonical](https://user-images.githubusercontent.com/11321805/49035875-ebd17400-f16a-11e8-9dce-6166f16548be.png)
+![canonical](https://user-images.githubusercontent.com/11321805/49035941-263b1100-f16b-11e8-8381-430e6bdb98de.png)
